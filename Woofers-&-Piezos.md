@@ -1,0 +1,1 @@
+Each driver pair is "one side" left or right, do not under any circumstances connect left and right outputs to two drivers mounted in the same enclosure volume as it could have some nasty and weird side effects when the bass output isn't perfect mono. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-12.html#post1536240))
