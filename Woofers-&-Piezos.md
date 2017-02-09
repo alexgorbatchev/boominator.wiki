@@ -9,5 +9,5 @@ Each driver pair is "one side" left or right, do not under any circumstances con
 
 ## Glueing
 
-- *Speaker magnets to plywood:* "JB Weld" in the US or "Liquid Metal" in Europe, basically 2 pack epoxy.
-- *Front of speakers and grills to plywood:* low modulus, neutral cure silicone. GE Silicone II in the US.
+- **Speaker magnets to plywood:** "JB Weld" in the US or "Liquid Metal" in Europe, basically 2 pack epoxy.
+- **Front of speakers and grills to plywood:** low modulus, neutral cure silicone. GE Silicone II in the US.
