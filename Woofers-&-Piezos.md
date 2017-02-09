@@ -2,6 +2,10 @@ Each driver pair is "one side" left or right, do not under any circumstances con
 
 ## Sealing Piezos
 
+[[images/sealed-piezos-01.jpg]]
+
+[[images/sealed-piezos-02.jpg]]
+
 - Must be non-acidic ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-204.html#post2636445)) low modulus, neutral cure silicone.
 - Don't ever use vinegar based acrylic sealer as the fumes will eat the speaker cones slowly. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-57.html#post2194350))
 - Fill on the grooves on the backside of the horn first then make thick circular rings of silicone roughly 1cm apart also on the back part of the horn. Check that the driver bit hasn't come loose. If it has, glue it into place. Cover the back of the driver bit with an even coat of silicone. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-204.html#post2636445))
