@@ -12,3 +12,4 @@ The original P.Audio speakers are pretty hard to find outside of Europe, because
 
 
 [PartsExpress]: http://www.parts-express.com
+[Ebay]: http://www.ebay.com
