@@ -4,9 +4,14 @@ The original P.Audio speakers are pretty hard to find outside of Europe, because
 
 ## Goldwood Based Build (USA)
 
-| Supplier | Part | Saturnus? | USD | Qty |
-|:----     |:--   |  :-----:  |  --:|  --:|
-| [Parts-Express] | [Goldwood GW-1058 10" Pro Woofer](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-252.html#post2835887) | ⭐️ | $37.50 | 4 |
+| Part | Saturnus? | Avg USD | Qty |
+|:--   |  :-----:  |      --:|  --:|
+| P.Audio HP10W or Goldwood GW-1058 10" Woofer | ⭐️ | $45 | 4 |
+
+### USA Suppliers
+
+* Goldwood GW-1058 10" Pro Woofer
+  * [Parts-Express](http://www.parts-express.com/goldwood-gw-1058-10-pro-woofer--290-380)
 
 ## P.Audio Based Build (Europe)
 
