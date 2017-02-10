@@ -1,8 +1,8 @@
 # Required Parts
 
-## Goldwood Based Build (USA)
+The original P.Audio speakers are pretty hard to find outside of Europe, because of that there are two separate part lists, one for USA based builders and the other for Europe based.
 
-Suggested parts list for USA based builders. The original P.Audio speakers are pretty hard to find outside of Europe.
+## Goldwood Based Build (USA)
 
 | Supplier | Part | Saturnus? | USD | Qty |
 |:----     |:--   |  :-----:  |  --:|  --:|
