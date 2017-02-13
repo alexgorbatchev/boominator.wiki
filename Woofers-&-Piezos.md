@@ -15,7 +15,7 @@ Each driver pair is "one side" left or right, do not under any circumstances con
 ## Which Silicone to Use?
 
 - Must be non-acidic ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-204.html#post2636445)) low modulus, neutral cure silicone.
-  - There are two types of modulus; Low Modulus and High Modulus. Low Modulus sealants accommodate more movement - this is evident as they are softer to touch. High Modulus sealants accommodate less movement. Based on this, it's easy to reason that Low Modulus is the preferred choice here due to high woofer vibration.
+- There are two types of modulus; Low Modulus and High Modulus. Low Modulus sealants accommodate more movement - this is evident as they are softer to touch. High Modulus sealants accommodate less movement. Based on this, it's easy to reason that Low Modulus is the preferred choice here due to high woofer vibration.
 - Don't ever use vinegar based acrylic sealer as the fumes will eat the speaker cones slowly. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-57.html#post2194350))
 
 ## Sound Adjustments
