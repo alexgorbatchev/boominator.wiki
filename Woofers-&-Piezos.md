@@ -1,6 +1,6 @@
 Each driver pair is "one side" left or right, do not under any circumstances connect left and right outputs to two drivers mounted in the same enclosure volume as it could have some nasty and weird side effects when the bass output isn't perfect mono. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-12.html#post1536240))
 
-## Sealing Piezos
+## Piezos
 
 [[images/sealed-piezos-01.jpg]]
 
@@ -11,6 +11,7 @@ Each driver pair is "one side" left or right, do not under any circumstances con
 - Fill on the grooves on the backside of the horn first then make thick circular rings of silicone roughly 1cm apart also on the back part of the horn. Check that the driver bit hasn't come loose. If it has, glue it into place. Cover the back of the driver bit with an even coat of silicone. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-204.html#post2636445))
 - Take apart the driver section and glue it back into place. More often than not the serious vibrations it is subjected to inside the cabinet will shake apart a low cost piezo only assembled with 2 small screws. They always improve a lot in sound when that is done. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-204.html#post2636445))
 - To get the best possible sound from these horns. Fill the "rip grooves" with acrylic sealant, and a big blob of sealant in the center of the back plate. Also screw the driver bit off and glue it back together. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-243.html#post2810700))
+- If the piezos are a bit loud you can lower their level by putting a cap in series. Seeing as those are replica types start with about 0.1uF in series and see if that's enough or too little. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-171.html#post2591419))
 
 ## Glueing
 
