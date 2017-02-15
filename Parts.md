@@ -15,7 +15,7 @@ The original P.Audio speakers are pretty hard to find outside of Europe, because
 
 | Supplier | Part | Reference | Avg USD | Qty |
 |:--       |:--   |  :-----:  |      --:|  --:|
-| [HomeDepot] | [Red Devil Sealant]() | [steveeboy](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-630.html#post4696416) | $7 | 1 |
+| [HomeDepot] | [Red Devil Sealant](http://www.homedepot.com/p/Red-Devil-RD3000-9-oz-Advanced-All-Purpose-Sealant-0986/202261785) | [steveeboy](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-630.html#post4696416) | $7 | 1 |
 
 [Amazon]: https://www.amazon.com
 [PartsExpress]: http://www.parts-express.com
