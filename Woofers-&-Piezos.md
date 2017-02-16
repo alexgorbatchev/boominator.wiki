@@ -26,3 +26,7 @@ Each driver pair is "one side" left or right, do not under any circumstances con
 
 - **Speaker magnets to plywood:** "JB Weld" in the US or "Liquid Metal" in Europe, basically 2 pack epoxy. ([steveeboy](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-630.html#post4696416))
 - **Front of speakers and grills to plywood:** low modulus, neutral cure silicone. GE Silicone II in the US. ([steveeboy](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-630.html#post4696416))
+
+# Woofer Mounting
+
+- Because GW-1058 is not as deep as the original P.audio HP10W, you have to add a piece of wood of about the same radius as the magnets to the center brace on both sides where the magnet goes. That means a 12mm piece with about 120mm diameter. This is easiest made from the front baffle woofer cut-outs. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-312.html#post3128002))
