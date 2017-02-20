@@ -30,3 +30,4 @@ Each driver pair is "one side" left or right, do not under any circumstances con
 # Woofer Mounting
 
 - Because GW-1058 is not as deep as the original P.audio HP10W, you have to add a piece of wood of about the same radius as the magnets to the center brace on both sides where the magnet goes. That means a 12mm piece with about 120mm diameter. This is easiest made from the front baffle woofer cut-outs. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-312.html#post3128002))
+- Remove the rubber surrounds from the grille (not the woofer) and sandwich the edges between the drivers and the baffle, the silicone sealant squishes through the grille holes and hold it all together. ([brummiejon](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-647.html#post4818167))
