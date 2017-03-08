@@ -13,7 +13,6 @@ The recommended material type for the enclosure is 12mm 9 ply filmed birch plywo
 - In principle you could use the center brace to divide the cabinet into two separate chambers, each with it's own reflex port and have a Boominator Mini of half the originals size plus a little for electronics. Just with each side playing the left and right signals instead of the same signal. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-27.html#post1738505))
 - The cabinet is tuned to 0 dB at 82 Hz which results in a free field -3 dB at 91 Hz, so roughly 90 Hz after which it rolls off 36 dB/octave due to both acoustic and electronic filtering. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-12.html#post1536240))
 - It's optimized for optimum response in actual typical listening positions, which is a very wide area, 2-3m from the speaker, 1-2m above on-axis, and up to 60 degree angle off-center. Original measurements included 16 different FR plots in those listening positions. The Boominator will practically never be listened to on-axis, unless you're lying flat on the ground in front of it (in which case your ears won't be on-axis anyways). ([Saturnus](http://techtalk.parts-express.com/forum/tech-talk-forum/57695-speaker-pairing-for-boombox-project-far-off-in-the-distance/page2))
-- The bond between the driver and the center brace is what holds the driver in place. The screws on the front are not necessary, just the sealant. The screws can help to hold it in place while it's being mounted. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-510.html#post3925282))
 
 ## Why not just use normal ply and veneer/varnish/paint it?
 
@@ -35,10 +34,13 @@ As an alternative MDF would be better if it's not possible to find birch ply. I 
 
 Make very sure to seal every single surface internally, so that the chipboard doesn't pick up too much moisture. Otherwise it'll become very heavy and fall apart very fast. The internal forces put on the wood is quite extreme. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-84.html#post2472676))
 
-## Construction Tips
+## Woofer Mounting
 
-* 
+- For mounting Goldwood GW-1058, cut out a piece of plywood to put on either side of the center brace, 12mm (0.5") so that the magnet is in direct contact with center brace. This can be done from the speaker cut-outs you have left from the sides ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-252.html#post2835887)).
+- The bond between the driver and the center brace is what holds the driver in place. The screws on the front are not necessary, just the sealant. The screws can help to hold it in place while it's being mounted. ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-510.html#post3925282))
+- Mounting woofers in such way linearizes the frequency response in the 3khz-3.5khz region. If you do not mount them correctly, it will have an audible dip in the frequency response due to diffraction ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-510.html#post3925282)).
+
+## Round Over
+
 * The 9mm 45 degree chamfer or full 12mm round over is correct on the Boominator with HP10W (or GW-1058). It serves to correct the slight dip between 600hz and 1khz ([Saturnus](http://forum.speakerplans.com/boominator-mini-development-thread_topic74610_post895982.html#895982)).
-* For mounting Goldwood GW-1058, cut out a piece of plywood to put on either side of the center brace, 12mm (0.5") so that the magnet is in direct contact with center brace. This can be done from the speaker cut-outs you have left from the sides ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-252.html#post2835887)).
-* Mounting woofers in such way linearizes the frequency response in the 3khz-3.5khz region. If you do not mount them correctly, it will have an audible dip in the frequency response due to diffraction ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-510.html#post3925282)).
-* The chemical metal between the driver and the center brace that holds the driver in place. The screw on the front is not needed, just the sealant but the screws help to hold it in place while it's being mounted ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-510.html#post3925282)).
+
