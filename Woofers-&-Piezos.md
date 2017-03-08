@@ -24,7 +24,7 @@ Each driver pair is "one side" left or right, do not under any circumstances con
 
 # Which Glue to Use?
 
-- **Speaker magnets to plywood:** "JB Weld" in the US or "Liquid Metal" in Europe, basically 2 pack epoxy. ([steveeboy](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-630.html#post4696416))
+- **Speaker magnets to plywood:** [J-B Weld](https://www.jbweld.com/collections/epoxy-adhesives/products/j-b-weld-twin-tube) in the US or "Liquid Metal" in Europe, basically 2 pack epoxy. ([steveeboy](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-630.html#post4696416))
 - **Front of speakers and grills to plywood:** low modulus, neutral cure silicone. GE Silicone II in the US. ([steveeboy](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-630.html#post4696416))
 
 # Woofer Mounting
