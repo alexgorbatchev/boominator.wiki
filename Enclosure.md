@@ -37,5 +37,8 @@ Make very sure to seal every single surface internally, so that the chipboard do
 
 ## Construction Tips
 
+* 
 * The 9mm 45 degree chamfer or full 12mm round over is correct on the Boominator with HP10W (or GW-1058). It serves to correct the slight dip between 600hz and 1khz ([Saturnus](http://forum.speakerplans.com/boominator-mini-development-thread_topic74610_post895982.html#895982)).
 * For mounting Goldwood GW-1058, cut out a piece of plywood to put on either side of the center brace, 12mm (0.5") so that the magnet is in direct contact with center brace. This can be done from the speaker cut-outs you have left from the sides ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-252.html#post2835887)).
+* Mounting woofers in such way linearizes the frequency response in the 3khz-3.5khz region. If you do not mount them correctly, it will have an audible dip in the frequency response due to diffraction ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-510.html#post3925282)).
+* The chemical metal between the driver and the center brace that holds the driver in place. The screw on the front is not needed, just the sealant but the screws help to hold it in place while it's being mounted ([Saturnus](http://www.diyaudio.com/forums/class-d/104402-boominator-another-stab-ultimate-party-machine-510.html#post3925282)).
